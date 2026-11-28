@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=42&duration=2200&pause=800&color=FF72FF&background=0D1117&center=true&vCenter=true&multiline=true&width=900&height=160&lines=Hello+there!+%F0%9F%91%8B;I'm+SrRiqui+%7C+Mechatronics+%26+Dev;Welcome+to+my+GitHub+profile+%F0%9F%9A%80" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=42&duration=2200&pause=800&color=FF72FF&background=0D1117&center=true&vCenter=true&multiline=true&width=900&height=160&lines=Hello+there!+%F0%9F%91%8B;I'm+SrRiqui+%7C+Mechatronics+%26+Dev;Pentesting+%7C+Web+%26+Local+Labs+%F0%9F%94%90" alt="Typing SVG" />
   </a>
 
   <br><br>
@@ -15,7 +15,7 @@
 
 <p>
   <img src="https://raw.githubusercontent.com/vibrantfix/vibrantfix/main/assets/gif/hello.gif" width="42px" alt="Waving hand" />
-  Hi! I'm <strong>SrRiqui</strong>, a <strong>Mechatronics Engineer</strong> and software developer 🎓. I'm passionate about building end-to-end solutions that connect hardware, software, and security—from robotics and automation to full-stack web applications 🚀. Outside of tech, I enjoy listening to music 🎵 and playing PC games 🎮.
+  Hi! I'm <strong>SrRiqui</strong>, a <strong>Mechatronics Engineer</strong>, software developer, and cybersecurity enthusiast 🎓. I build solutions that bridge hardware, full-stack web development, and security—while sharpening my skills in <strong>local & web pentesting</strong> through hands-on lab environments 🚀. Outside of tech, I enjoy listening to music 🎵 and playing PC games 🎮.
 </p>
 
 <img src="https://github.com/halfrost/halfrost/blob/master/icons/header_.png?raw=true" width="100%" alt="Divider" />
@@ -27,10 +27,11 @@
 ### <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="35px" alt="About Me" /> About Me
 
 - 🎓 Background in **Mechatronics Engineering** & **Software Development**.
-- 🤖 Enthusiast of **robotics, electronics, web development, and cybersecurity**.
-- 🛠️ Currently building full-stack projects with **JavaScript, Node.js, and MySQL**.
+- 🔐 Practicing **local, network, and web pentesting** in isolated virtual labs.
+- 🛠️ Building full-stack applications with **JavaScript, Node.js, HTML, CSS, and MySQL**.
+- 🤖 Passionate about **robotics, electronics, and Linux systems**.
 - 🎧 Hobbies: **listening to music 🎵 and playing games 🎮**.
-- 💬 Ask me about **hardware, CAD, web dev, or Linux**—always happy to collaborate.
+- 💬 Ask me about **web dev, security labs, hardware, or Linux**.
 
 <br clear="right"/>
 
@@ -40,7 +41,7 @@
 
 ### 👨‍💻 Programming & Markup Languages
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=js,html,css,py,java&theme=dark" alt="JavaScript, HTML, CSS, Python, Java" />
+  <img src="https://skillicons.dev/icons?i=js,html,css,py,java,bash&theme=dark" alt="JavaScript, HTML, CSS, Python, Java, Bash" />
 </p>
 
 ### 🧰 Runtime, Frameworks & Databases
@@ -50,7 +51,29 @@
 
 ### 💻 Hardware, OS & Tools
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=arduino,autocad,vscode,git,github,linux,windows&theme=dark" alt="Arduino, AutoCAD, VS Code, Git, GitHub, Linux, Windows" />
+  <img src="https://skillicons.dev/icons?i=arduino,autocad,vscode,git,github,kali,linux,windows&theme=dark" alt="Arduino, AutoCAD, VS Code, Git, GitHub, Kali Linux, Linux, Windows" />
+</p>
+
+---
+
+## 🔐 Pentesting & Cybersecurity Focus
+
+| Area | What I Practice |
+| :--- | :--- |
+| **🌐 Web Pentesting** | Traffic interception, directory & endpoint fuzzing, vulnerability discovery, and OWASP Top 10 web security labs. |
+| **🖥️ Local & Network Pentesting** | Network reconnaissance, service & vulnerability scanning, IDS monitoring, and exploitation inside isolated VM labs. |
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux" />
+  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite" />
+  <img src="https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white" alt="OWASP" />
+  <img src="https://img.shields.io/badge/Hack_The_Box-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black" alt="Hack The Box" />
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark" />
+  <img src="https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white" alt="VirtualBox" />
+  <img src="https://img.shields.io/badge/Nmap-1F2937?style=for-the-badge&color=243694" alt="Nmap" />
+  <img src="https://img.shields.io/badge/Gobuster-1F2937?style=for-the-badge&color=6A2C91" alt="Gobuster" />
+  <img src="https://img.shields.io/badge/Snort_IDS-1F2937?style=for-the-badge&color=9D4EDD" alt="Snort IDS" />
+  <img src="https://img.shields.io/badge/OpenVAS-1F2937?style=for-the-badge&color=3B82F6" alt="OpenVAS" />
 </p>
 
 ---
@@ -65,33 +88,6 @@
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=SrRiqui&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
-
----
-
-## ⏱️ Weekly Coding Activity
-
-<!--START_SECTION:waka-->
-
-**I'm a Night 🦉**
-
-```text
-🌞 Morning                  00 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-🌆 Daytime                  00 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-🌃 Evening                  00 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-🌙 Night                    00 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
-```
-
-📊 **This Week I Spent My Time On**
-
-```text
-🕑︎ Time zone: America/Colombia
-
-💬 Programming Languages: 
-Python                         10 mins          █░░░░░░░░░░░░░░░░░░░░░░░░   03.15 % 
-
-💻 Operating System: 
-```
-<!--END_SECTION:waka-->
 
 ---
 
